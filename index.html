@@ -3,34 +3,126 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Receita de bolo</title>
+    <title>Receita de Bolo de Cenoura</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
     <header>
-        <h1>Receita de Bolo de Cenoura</h1>
+        <div class="header-content">
+            <h1>🥕 Receita de Bolo de Cenoura</h1>
+            <p class="subtitle">Uma receita deliciosa e fácil de fazer</p>
+        </div>
     </header>
-     <main>
-    <section class="galeria"> </section>
 
-    <div class="container">
-         <section class="contedo">
-         <div class="card">
-            <h2>Ingredientes da Massa</h2>
+    <main class="container">
+        <!-- Info Cards -->
+        <div class="info-cards">
+            <div class="info-card">
+                <span class="icon">⏱️</span>
+                <h3>Tempo Total</h3>
+                <p>50 minutos</p>
+            </div>
+            <div class="info-card">
+                <span class="icon">👨‍🍳</span>
+                <h3>Dificuldade</h3>
+                <p>Fácil</p>
+            </div>
+            <div class="info-card">
+                <span class="icon">🍰</span>
+                <h3>Rendimento</h3>
+                <p>8 porções</p>
+            </div>
+        </div>
 
-            <ul>
-                <li>3 cenouras médias picadas</li>
-                <li>3 ovos</li>
-                <li>1 xícara de óleo</li>
-                <li>2 xícara de açúcar</li>
-                <li>2 xícaras de farinha de trigo</li>
-                <li>1 colher (sopa) de fermento em pó</li>
-            </ul>
-                 </div>
+        <!-- Ingredientes -->
+        <section class="recipe-section">
+            <div class="card">
+                <h2>📝 Ingredientes da Massa</h2>
+                <ul class="ingredients-list">
+                    <li><input type="checkbox" class="ingredient-check"> 3 cenouras médias picadas</li>
+                    <li><input type="checkbox" class="ingredient-check"> 3 ovos</li>
+                    <li><input type="checkbox" class="ingredient-check"> 1 xícara de óleo</li>
+                    <li><input type="checkbox" class="ingredient-check"> 2 xícaras de açúcar</li>
+                    <li><input type="checkbox" class="ingredient-check"> 2 xícaras de farinha de trigo</li>
+                    <li><input type="checkbox" class="ingredient-check"> 1 colher (sopa) de fermento em pó</li>
+                </ul>
+            </div>
 
-                
-         </section>
-    </div>
+            <div class="card">
+                <h2>🍴 Ingredientes da Cobertura</h2>
+                <ul class="ingredients-list">
+                    <li><input type="checkbox" class="ingredient-check"> 200g de queijo crème ou requeijão</li>
+                    <li><input type="checkbox" class="ingredient-check"> 100g de manteiga amolecida</li>
+                    <li><input type="checkbox" class="ingredient-check"> 3 xícaras de açúcar de confeiteiro</li>
+                    <li><input type="checkbox" class="ingredient-check"> 1 colher (chá) de extrato de baunilha</li>
+                </ul>
+            </div>
+        </section>
 
-</main>
+        <!-- Modo de Preparo -->
+        <section class="recipe-section">
+            <div class="card">
+                <h2>👨‍🍳 Modo de Preparo</h2>
+                <ol class="instructions-list">
+                    <li>
+                        <strong>Preparar a massa:</strong> Bata as cenouras, ovos e óleo no liquidificador até virar um suco.
+                    </li>
+                    <li>
+                        <strong>Misturar secos:</strong> Em uma tigela, misture a farinha, açúcar e fermento em pó.
+                    </li>
+                    <li>
+                        <strong>Juntar ingredientes:</strong> Despeje o suco de cenoura sobre os ingredientes secos e misture bem.
+                    </li>
+                    <li>
+                        <strong>Assar:</strong> Despeje a massa em uma forma untada e enfarinhada. Asse em forno preaquecido a 180°C por 35-40 minutos.
+                    </li>
+                    <li>
+                        <strong>Esfriar:</strong> Deixe o bolo esfriar completamente antes de desenformar.
+                    </li>
+                    <li>
+                        <strong>Preparar cobertura:</strong> Bata o queijo crème com a manteiga, depois adicione o açúcar de confeiteiro e baunilha.
+                    </li>
+                    <li>
+                        <strong>Finalizar:</strong> Espalhe a cobertura sobre o bolo frio e decore com raspas de cenoura ou caldas coloridas.
+                    </li>
+                </ol>
+            </div>
+        </section>
+
+        <!-- Dicas -->
+        <section class="recipe-section">
+            <div class="card tips-card">
+                <h2>💡 Dicas Importantes</h2>
+                <ul class="tips-list">
+                    <li>Use cenouras frescas para melhor sabor</li>
+                    <li>Não abra o forno enquanto o bolo está assando</li>
+                    <li>Deixe o bolo esfriar completamente antes de cobrir para não derreter a cobertura</li>
+                    <li>Você pode adicionar chocolate ralado à cobertura para variar</li>
+                    <li>Guarde em geladeira por até 3 dias</li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- Timer -->
+        <section class="recipe-section">
+            <div class="card timer-card">
+                <h2>⏲️ Temporizador</h2>
+                <div class="timer-container">
+                    <div class="timer-display">35:00</div>
+                    <div class="timer-buttons">
+                        <button id="startBtn" class="btn btn-primary">Iniciar</button>
+                        <button id="pauseBtn" class="btn btn-secondary" disabled>Pausar</button>
+                        <button id="resetBtn" class="btn btn-secondary">Resetar</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>Aproveite seu bolo de cenoura! 😋</p>
+    </footer>
+
+    <script src="script.js"></script>
 </body>
 </html>
